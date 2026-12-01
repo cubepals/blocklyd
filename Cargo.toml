@@ -62,7 +62,7 @@ tempfile = "3"
 # Observability.
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["fmt", "json", "env-filter"] }
-prometheus-client = "0.25"
+prometheus-client = "0.26"
 
 # Linux: kill a timed-out exec by host pid, statvfs for disk space, FICLONE, CLOCK_BOOTTIME.
 rustix = { version = "1", features = ["fs", "process", "param", "time"] }
