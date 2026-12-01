@@ -138,7 +138,7 @@ jobs:
       - name: Rust from rust-toolchain.toml
         run: rustup toolchain install
       # The release's own binary, not a build from source on every run.
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-deny@0.20.2
       # Advisories (RustSec), licenses, banned crates and sources: deny.toml.
