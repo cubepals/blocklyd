@@ -138,7 +138,7 @@ jobs:
       - name: Rust from rust-toolchain.toml
         run: rustup toolchain install
       # The release's own binary, not a build from source on every run.
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-deny@0.20.2
       # Advisories (RustSec), licenses, banned crates and sources: deny.toml.
@@ -221,7 +221,7 @@ jobs:
         with:
           bun-version-file: cubepals/package.json
       # The node endpoint runs on Node, as in production.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22.23.2
       - run: bun install --frozen-lockfile
