@@ -35,7 +35,7 @@ webpki = { package = "rustls-webpki", version = "0.103", default-features = fals
 rcgen = { version = "0.14", default-features = false, features = ["pem", "ring", "crypto"] }
 
 # Docker Engine API client (unix socket, hyper 1).
-bollard = { version = "0.21.1", default-features = false, features = ["pipe"] }
+bollard = { version = "0.22.0", default-features = false, features = ["pipe"] }
 
 # Data, config, errors, CLI.
 serde = { version = "1", features = ["derive"] }
@@ -62,7 +62,7 @@ tempfile = "3"
 # Observability.
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["fmt", "json", "env-filter"] }
-prometheus-client = "0.25"
+prometheus-client = "0.26"
 
 # Linux: kill a timed-out exec by host pid, statvfs for disk space, FICLONE, CLOCK_BOOTTIME.
 rustix = { version = "1", features = ["fs", "process", "param", "time"] }
